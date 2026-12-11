@@ -6,6 +6,7 @@ import { ArrowRight, Tag } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
 
+
 const SLIDES = [
   {
     title: "Listen Beyond",
@@ -16,6 +17,7 @@ const SLIDES = [
     img: "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=1200&q=80",
     link: "/shop"
   },
+
   {
     title: "Vibrant Beats",
     titleBold: "For Everyone.",
@@ -25,6 +27,7 @@ const SLIDES = [
     img: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&q=80",
     link: "/shop"
   },
+  
   {
     title: "True Wireless",
     titleBold: "True Freedom.",

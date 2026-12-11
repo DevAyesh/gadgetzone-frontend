@@ -18,6 +18,7 @@ export function CartPageContent() {
     setMounted(true);
   }, []);
 
+
   if (!mounted) {
     return (
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
@@ -29,6 +30,7 @@ export function CartPageContent() {
       </div>
     );
   }
+
 
   if (items.length === 0) {
     return (
@@ -44,6 +46,7 @@ export function CartPageContent() {
       </div>
     );
   }
+
 
   return (
     <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start">
@@ -72,6 +75,7 @@ export function CartPageContent() {
                 </div>
               </Link>
 
+
               <div className="flex items-center justify-between gap-4 sm:justify-end">
                 <div className="flex items-center rounded-lg border border-border/60" aria-label={`Quantity for ${item.name}`}>
                   <Button type="button" variant="ghost" size="icon-sm" className="rounded-r-none" onClick={() => updateQuantity(item.id, item.quantity - 1)} aria-label={`Decrease ${item.name} quantity`}>
@@ -88,6 +92,7 @@ export function CartPageContent() {
                 </Button>
               </div>
             </div>
+            
           ))}
         </CardContent>
       </Card>
